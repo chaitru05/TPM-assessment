@@ -220,19 +220,7 @@ docs/           Phase-specific implementation and manual test notes
 - Daily completion = active patients with today's task / active patients × 100.
 - Zero denominators display **N/A**.
 
-## Verification and honest scope
 
-Run the checks from the repository root:
-
-```bash
-node --test tests/*.test.mjs
-npm run lint
-npm run build
-```
-
-Automated tests exercise role checks, capacity, duplicate prevention, fever-free dates, outcomes, bed reuse, persistence, reset, analytics and the complete judge walkthrough at the store level.
-
-These checks do not prove every browser interaction or screen layout. Keyboard focus, modals, chart appearance, browser console warnings and mobile layouts require the manual checklist in [Phase 9 verification](docs/phase-9.md). Run the demonstration once in the browser before presenting it.
 
 ## Assumptions and limitations
 

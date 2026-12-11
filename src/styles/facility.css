@@ -1,0 +1,31 @@
+.analytics-stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.benchmark-strip { display: flex; flex-wrap: wrap; gap: 16px 28px; padding: 16px 20px; margin-bottom: 24px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text-secondary); font-size: 13px; }
+.benchmark-strip strong { color: var(--text-primary); }
+.mortality-warning { display: flex; align-items: flex-start; gap: 12px; padding: 18px; margin-bottom: 20px; color: #991B1B; border: 1px solid #FECACA; background: #FEF2F2; border-radius: 8px; }
+.mortality-warning p { color: inherit; font-weight: 600; }
+.analytics-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-bottom: 24px; }
+.analytics-chart { height: 300px; margin: 14px; min-width: 0; }
+.chart-note { padding: 14px 22px; font-size: 12px; line-height: 1.7; }
+.metric-definitions { padding: 24px; }
+.metric-definitions p { margin-top: 12px; font-size: 13px; line-height: 1.8; }
+.bed-legend, .bed-legend > span { display: flex; align-items: center; gap: 8px; }
+.bed-legend { flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.legend-dot { width: 13px; height: 13px; border-radius: 4px; border: 2px solid currentColor; }
+.bed-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(125px, 1fr)); gap: 14px; padding: 20px 24px 26px; }
+.bed-tile { border: 1px solid; border-radius: 10px; padding: 18px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px; min-width: 0; }
+.bed-tile:hover { box-shadow: 0 0 0 2px currentColor; }
+.bed-tile > span { font-size: 11px; }
+.bed-tile strong { font-size: 15px; }
+.bed-status { font-weight: 600; }
+.bed-available { background: #F0FDF4; color: #166534; border-color: #86EFAC; }
+.bed-occupied { background: #FEF2F2; color: #991B1B; border-color: #FCA5A5; }
+.bed-pending { background: #FFFBEB; color: #92400E; border-color: #FCD34D; }
+.bed-detail { display: flex; flex-direction: column; gap: 18px; margin-top: 20px; }
+@media (max-width: 1250px) { .analytics-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .analytics-charts { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .analytics-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bed-panel .panel-heading { align-items: flex-start; flex-direction: column; }
+  .bed-grid { padding: 16px; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+  .analytics-chart { margin-inline: 4px; }
+}

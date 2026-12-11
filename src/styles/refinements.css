@@ -1,0 +1,76 @@
+/* Shared visual refinements; clinical rules remain in the centralized store. */
+.app-body, .main-content, .panel, .stat-card, .analytics-charts > *, .workspace-card { min-width: 0; }
+h1, h2, h3, .stat-top > span, .page-heading p { overflow-wrap: anywhere; }
+.panel-heading { flex-wrap: wrap; }
+.panel-heading h2 { line-height: 1.45; }
+.stat-card { height: 100%; }
+.stat-top { align-items: flex-start; min-height: 36px; }
+.stat-icon { flex-shrink: 0; }
+.stat-value { font-variant-numeric: tabular-nums; line-height: 1.25; }
+.button, .icon-button { min-height: 44px; }
+.icon-button { min-width: 44px; }
+.button { line-height: 1.4; text-align: center; }
+.button-secondary:not(:disabled):hover, .icon-button:not(:disabled):hover { background: #F1F5F9; border-color: #CBD5E1; }
+.button:disabled { opacity: .6; }
+.button-primary:disabled:hover { background: var(--primary); }
+.button-secondary:disabled:hover { background: white; }
+.button-danger:disabled:hover { background: var(--danger); }
+.input, .select, .textarea { min-width: 0; line-height: 1.5; }
+.textarea { resize: vertical; min-height: 120px; }
+.input:focus, .select:focus, .textarea:focus { border-color: var(--primary); }
+.input:disabled, .select:disabled, .textarea:disabled { color: #475569; background: #F1F5F9; cursor: not-allowed; }
+.input[aria-invalid="true"] { border-color: var(--danger); }
+.field-label { font-size: 13px; }
+.field-help, .form-error, .patient-summary, .measurement-time { overflow-wrap: anywhere; }
+.form-error:empty { min-height: 0; margin-top: 0; }
+.table-scroll { overscroll-behavior-x: contain; border-radius: 0 0 10px 10px; }
+.table-scroll:focus-visible { outline-offset: -3px; }
+.data-table th { letter-spacing: .2px; }
+.data-table tbody tr:focus-within { background: #EFF6FF; }
+.data-table td { line-height: 1.6; }
+.patient-id { white-space: normal; overflow-wrap: anywhere; min-width: 105px; max-width: 200px; }
+.patient-name { display: inline-block; white-space: normal; min-width: 130px; max-width: 240px; overflow-wrap: anywhere; }
+.table-action { min-height: 40px; }
+.empty-state { min-height: 230px; justify-content: center; }
+.care-modal { overscroll-behavior: contain; }
+.modal-heading { position: sticky; top: 0; z-index: 1; background: var(--surface); }
+.modal-heading h2 { font-size: 18px; }
+.modal-heading .icon-button { flex-shrink: 0; }
+.modal-content { line-height: 1.7; }
+.modal-actions { flex-wrap: wrap; }
+.confirmation-check { cursor: pointer; padding: 12px; border: 1px solid var(--border); border-radius: 8px; }
+.confirmation-check:focus-within { outline: 2px solid var(--primary); outline-offset: 2px; }
+.confirmation-check input { accent-color: var(--primary); }
+.reset-panel { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; padding: 24px; margin-top: 30px; }
+.reset-panel p { font-size: 13px; margin-top: 6px; }
+.reset-summary { padding-left: 22px; color: #475569; font-size: 13px; }
+.reset-summary li + li { margin-top: 6px; }
+.care-toast { font-family: inherit; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; max-width: min(420px, calc(100vw - 32px)) !important; border: 1px solid var(--border); border-radius: 10px !important; }
+@media (max-width: 1150px) {
+  .navbar-actions { justify-content: flex-end; }
+  .navbar .role-label { border-left: 0; padding-left: 0; }
+}
+@media (max-width: 760px) {
+  .navbar { align-items: flex-start; padding: 14px 16px; }
+  .navbar-actions { min-width: 0; gap: 10px; }
+  .navbar .session-buttons { justify-content: flex-end; }
+  .navbar .session-buttons .button { min-height: 44px; }
+  .main-content { padding: 24px 16px; }
+  .sidebar { padding: 20px 16px; }
+  .sidebar nav { grid-template-columns: 1fr; }
+  .nav-link { min-height: 44px; margin-bottom: 2px; }
+  .input, .select, .textarea { font-size: 16px; }
+  .panel-heading { padding: 16px; gap: 8px; }
+  .page-heading .button { align-self: stretch; }
+  .modal-actions .button { flex: 1 1 140px; }
+  .patient-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .patient-details dd { overflow-wrap: anywhere; }
+  .reset-panel { padding: 20px; }
+  .reset-panel > .button { width: 100%; }
+}
+@media (max-width: 400px) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .role-label .avatar { display: none; }
+  .patient-details { grid-template-columns: 1fr; }
+  .modal-heading h2 { font-size: 16px; }
+}

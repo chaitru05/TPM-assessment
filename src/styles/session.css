@@ -1,0 +1,35 @@
+.session-buttons, .role-shortcuts { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.role-shortcuts { margin-bottom: 28px; }
+.navbar { flex-wrap: wrap; }
+.navbar-actions { flex-wrap: wrap; gap: 14px; }
+.navbar .button { min-height: 38px; padding: 8px 11px; font-size: 12px; }
+.login-page { min-height: 100svh; display: flex; flex-direction: column; padding: 32px 5vw 24px; }
+.login-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.login-brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text-primary); font-size: 24px; font-weight: 700; }
+.login-brand .brand-icon { color: white; }
+.login-content { width: 100%; max-width: 1100px; margin: auto; padding: 64px 0; text-align: center; }
+.login-content h1 { font-size: clamp(28px, 3.6vw, 42px); }
+.login-description { max-width: 580px; margin: 18px auto 34px; font-size: 15px; }
+.role-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 30px 0; }
+.role-card { display: flex; flex-direction: column; text-align: left; padding: 26px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text-primary); box-shadow: 0 2px 4px #0F172A05; }
+.role-card:hover { border-color: var(--primary); background: #F8FBFF; }
+.role-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.role-card-title { font-size: 21px; font-weight: 650; margin: 4px 0 12px; }
+.role-card-description { color: #475569; font-size: 14px; line-height: 1.7; }
+.role-card-detail { display: block; color: var(--text-secondary); font-size: 12px; margin: 18px 0 6px; flex: 1; }
+.role-card .workspace-link { padding-top: 18px; border-top: 1px solid var(--border); }
+.demo-disclaimer { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 12px; margin: 26px auto 8px; max-width: 700px; }
+.login-preservation, .login-footer { font-size: 12px; color: var(--text-secondary); text-align: center; }
+@media (max-width: 1000px) {
+  .navbar-actions { gap: 10px; }
+  .navbar .current-date { display: none; }
+}
+@media (max-width: 760px) {
+  .role-grid { grid-template-columns: 1fr; }
+  .login-content { padding: 44px 0; }
+  .role-card { padding: 24px; }
+  .navbar-actions { flex: 1; }
+  .navbar .session-buttons { width: 100%; }
+  .navbar .role-label { margin-left: auto; }
+  .demo-disclaimer { align-items: flex-start; }
+}

@@ -1,0 +1,21 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 10px 16px; border: 1px solid var(--border); border-radius: 8px; font-weight: 600; font-size: 13px; background: white; color: var(--text-primary); }
+.button-primary { background: var(--primary); color: white; border-color: var(--primary); }
+.button-primary:hover { background: #1D4ED8; }
+.button-secondary:hover { background: #F1F5F9; }
+.icon-button { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); border-radius: 8px; }
+.input, .select, .textarea { width: 100%; min-height: 42px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text-primary); }
+.input::placeholder, .textarea::placeholder { color: var(--text-secondary); }
+.field-label { display: block; margin-bottom: 6px; font-weight: 600; }
+.status-badge { display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 6px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.status-info { background: #EFF6FF; color: #1D4ED8; }
+.status-neutral { background: #F1F5F9; color: #475569; }
+.status-success { background: #DCFCE7; color: #166534; }
+.status-warning { background: #FEF3C7; color: #92400E; }
+.status-danger { background: #FEE2E2; color: #991B1B; }
+.panel, .stat-card, .workspace-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 2px 3px #0F172A03; }
+.panel-heading { padding: 19px 24px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.empty-state { padding: 43px 24px; text-align: center; display: flex; align-items: center; flex-direction: column; gap: 12px; }
+.empty-icon { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 12px; color: #64748B; background: #F1F5F9; margin-bottom: 5px; }
+.empty-state h2 { font-size: 16px; }
+.empty-state p { max-width: 440px; font-size: 13px; line-height: 1.7; }
+.empty-state .button { margin-top: 8px; }

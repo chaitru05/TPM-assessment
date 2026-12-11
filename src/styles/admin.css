@@ -1,0 +1,12 @@
+.admission-control { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 26px; }
+.capacity-notice { color: #92400E; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 8px; padding: 12px 16px; font-size: 13px; }
+.admission-intro { margin-bottom: 20px; }
+.admission-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.admission-fields .full-width { grid-column: 1 / -1; }
+.patient-long-id { max-width: 240px; overflow-wrap: anywhere; }
+.outcome-summary { margin-bottom: 24px; padding: 20px 24px; }
+.outcome-summary p { margin-top: 8px; }
+@media (max-width: 500px) {
+  .admission-fields { grid-template-columns: 1fr; }
+  .admission-control { align-items: stretch; flex-direction: column; }
+}
